@@ -1,0 +1,10 @@
+{
+  "name": "findash-ads",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Projeto acadêmico de controle financeiro pessoal",
+  "type": "module",
+  "engines": { "node": "22.x" },
+  "scripts": { "start": "node server.js", "test": "node --test" },
+  "dependencies": { "pg": "^8.16.3" }
+}

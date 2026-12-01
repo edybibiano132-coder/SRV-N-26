@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: findash-ads
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: findash-db
+          property: connectionString
+
+databases:
+  - name: findash-db
+    plan: free
+    ipAllowList: []
